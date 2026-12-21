@@ -107,3 +107,16 @@ nav .btn {
     color: #fff;
     margin-bottom: 5px;
 }
+
+.up {
+    color: #2ecc71;
+}
+
+.down {
+    color: #e74c3c;
+}
+
+.changeS {
+    font-size: 0.75em;
+    margin-left: 6px;
+}
